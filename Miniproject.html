@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./Miniproject.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>DANH SÁCH CÔNG VIỆC</h2>
+
+      <div class="input-group">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Nhập tên công việc mới..."
+        />
+        <button id="add-btn" onclick="addTodo()">Thêm</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+
+      <div class="footer">
+        <span id="todo-count">0/0 công việc</span>
+        <div id="all-done-badge" class="hidden">Hoàn thành tất cả</div>
+      </div>
+    </div>
+    <script src="./Miniproject.js"></script>
+  </body>
+</html>
